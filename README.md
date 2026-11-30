@@ -49,7 +49,7 @@ No previous experience with AI, machine learning, or large language models is re
 ## Source Code 
 
 - [Download the Starter Project](/HelloRecipes-Starter.zip) 
-- Download the Final Project 
+- [Download the Final Project](/HelloRecipes-Final.zip) 
 
 ## Resources
 
