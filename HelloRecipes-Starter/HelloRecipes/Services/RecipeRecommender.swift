@@ -12,6 +12,6 @@ import Observation
 @Observable
 class RecipeRecommender {
     
-    private(set) var recipes: [Recipe] = [] 
+    //private(set) var recipes: [Recipe] = [] 
    
 }

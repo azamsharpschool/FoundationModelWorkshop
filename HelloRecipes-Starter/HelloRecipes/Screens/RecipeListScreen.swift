@@ -40,7 +40,10 @@ struct RecipeListScreen: View {
             
             if let errorMessage {
                 Text(errorMessage)
-            } else if recipeRecommender.recipes.isEmpty {
+            }
+            
+            /*
+            else if recipeRecommender.recipes.isEmpty {
                ProgressView("Loading delicious recipes...")
                     .frame(maxWidth: .infinity, alignment: .center)
             } else {
@@ -55,7 +58,8 @@ struct RecipeListScreen: View {
                         }
                     }.disabled(!hasLoadedRecipes)
                 }
-            }
+            } */
+            
         }.task {
             
             guard !hasLoadedRecipes else { return }

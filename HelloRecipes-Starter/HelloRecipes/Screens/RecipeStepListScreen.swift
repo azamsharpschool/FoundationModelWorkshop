@@ -12,24 +12,23 @@ struct RecipeStepListScreen: View {
     
     let recipeName: String
     @Environment(RecipeRecommender.self) private var recipeRecommender
-    @State private var recipeSteps: [RecipeStep.PartiallyGenerated] = []
     
     var body: some View {
-        List(recipeSteps) { step in
+        List(1...10, id: \.self) { step in
             VStack(alignment: .leading) {
                 
                 HStack {
-                    if let stepNumber = step.stepNumber {
-                        Text("\(stepNumber)")
+                    
+                        Text("\(step)")
                             .padding(8)
                             .background(.green)
                             .foregroundStyle(.white)
                             .clipShape(Circle())
-                    }
-                    Text(step.name ?? "")
+                    
+                    Text("Step #\(step)")
                         .font(.headline)
                 }
-                Text(step.instructions ?? "")
+                Text("Step Instructions: \(step)")
             }
         }
         .navigationTitle(recipeName)
