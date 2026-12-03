@@ -11,7 +11,6 @@ import FoundationModels
 struct RecipeListScreen: View {
     
     let ingredients: Set<Ingredient>
-    @Environment(RecipeRecommender.self) private var recipeRecommender
     @State private var errorMessage: String?
     @State private var hasLoadedRecipes = false
     
@@ -37,28 +36,7 @@ struct RecipeListScreen: View {
             .padding()
             .frame(maxWidth: .infinity, alignment: .leading)
             .background(.green.opacity(0.08), in: RoundedRectangle(cornerRadius: 16))
-            
-            if let errorMessage {
-                Text(errorMessage)
-            }
-            
-            /*
-            else if recipeRecommender.recipes.isEmpty {
-               ProgressView("Loading delicious recipes...")
-                    .frame(maxWidth: .infinity, alignment: .center)
-            } else {
-                ForEach(recipeRecommender.recipes) { recipe in
-                    NavigationLink {
-                        RecipeStepListScreen(recipeName: recipe.name)
-                    } label: {
-                        VStack(alignment: .leading) {
-                            Text(recipe.name)
-                            Text(recipe.description)
-                                .opacity(0.5)
-                        }
-                    }.disabled(!hasLoadedRecipes)
-                }
-            } */
+           
             
         }.task {
             
