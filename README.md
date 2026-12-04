@@ -9,7 +9,7 @@ Welcome to the Apple Foundation Models workshop! In this hands-on workshop, you 
 Throughout this workshop, we will build **HelloRecipes**, an AI-powered recipe recommendation app from scratch.
 
 The application allows users to:
-
+   
 - Select ingredients from a predefined list.
 - Generate personalized recipe recommendations.
 - View ingredients and preparation times.
