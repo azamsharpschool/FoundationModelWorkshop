@@ -1,5 +1,7 @@
 # Build Your First AI-Powered iOS App with Apple Foundation Models
 
+![Build an AI Recipe App](/Images/Build%20an%20AI%20Recipe%20App.png)
+
 Welcome to the Apple Foundation Models workshop! In this hands-on workshop, you will learn how to build intelligent iOS applications using SwiftUI and Apple's on-device large language model.
 
 ## HelloRecipes
